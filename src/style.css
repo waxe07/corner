@@ -1,0 +1,56 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;overflow:hidden;overscroll-behavior:none}
+/* SF Pro is taken by its exact name; on iPhone and Mac it is the system font. */
+@font-face{font-family:TG;font-weight:400;src:local('SFProText-Regular'),local('SF Pro Text Regular'),local('SFProDisplay-Regular'),local('SF Pro Display Regular')}
+@font-face{font-family:TG;font-weight:500;src:local('SFProText-Medium'),local('SF Pro Text Medium'),local('SFProDisplay-Medium'),local('SF Pro Display Medium')}
+@font-face{font-family:TG;font-weight:600;src:local('SFProText-Semibold'),local('SF Pro Text Semibold'),local('SFProDisplay-Semibold'),local('SF Pro Display Semibold')}
+@font-face{font-family:TGR;font-weight:600;src:local('SFProRounded-Semibold'),local('SF Pro Rounded Semibold'),local('SFProRounded-Bold'),local('SF Pro Rounded Bold')}
+body{font-family:TG,-apple-system,BlinkMacSystemFont,Inter,Roboto,'Segoe UI',sans-serif;color:#fff;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;user-select:none;-webkit-user-select:none}
+.apple *{letter-spacing:normal!important}
+b,i,s,u,em{font-weight:inherit;font-style:normal;text-decoration:none}
+#stage{position:absolute;inset:0;overflow:hidden}
+#phone{position:absolute;left:50%;top:50%;margin:-437px 0 0 -201px;width:402px;height:874px;overflow:hidden;background:#000;touch-action:none;transform-origin:50% 50%}
+body.framed{background:#0b0c0e}
+.framed #phone{border-radius:62px;box-shadow:0 0 0 11px #0b0b0d,0 0 0 12.5px #6d6d72}
+.wall{width:402px;height:874px;background-size:402px 874px}
+.list{width:402px;height:0}
+.list>*{position:absolute;left:0;top:0}
+.day{width:402px;height:34px;display:grid;place-items:center;font-size:13px;font-weight:500;letter-spacing:.2px}
+.day span{height:22px;line-height:23px;padding:0 7px;border-radius:11px;background:#1a1a1c99}
+.time{display:flex;align-items:center;gap:3.5px;font-size:11px;line-height:13px;letter-spacing:.2px;color:#ffffff80;font-variant-numeric:tabular-nums;white-space:nowrap}
+.edge{width:402px;pointer-events:none}
+.edge.top{height:150px;background:linear-gradient(#000000e0 35%,#000000b8 58%,#00000070 76%,#0000);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);-webkit-mask-image:linear-gradient(#000 62%,#0000);mask-image:linear-gradient(#000 62%,#0000)}
+.edge.bottom{top:auto!important;bottom:0;height:120px;background:linear-gradient(#0000,#00000059 34%,#000000b8 70%)}
+.glass{position:absolute;left:0;top:0;pointer-events:none}
+.glass>*{position:absolute;left:0;top:0;width:100%;height:100%}
+.glass-art{overflow:visible}
+.glass-shine{opacity:0}
+.label{pointer-events:none;display:grid;place-items:center}
+.label svg{display:block}
+.title,.heading{text-align:center;font-size:17px;line-height:20px;font-weight:600;letter-spacing:.25px;align-content:center;height:44px;white-space:nowrap}
+.title small{display:block;font-size:13px;line-height:15px;font-weight:400;letter-spacing:.1px;color:#3e88f7}
+.clock{left:0;width:140px;top:22px!important;text-align:center;font-size:17px;font-weight:600;letter-spacing:.2px;pointer-events:none}
+.system{left:0;top:0;width:402px;height:62px;pointer-events:none}
+.island{left:138px!important;top:14px!important;width:126px;height:37px;border-radius:18.5px;background:#000;pointer-events:none}
+
+#phone>*{position:absolute;left:0;top:0}
+.post{pointer-events:none}
+.sheet{position:absolute;left:0;top:0}
+.sheet:before{content:"";position:absolute;inset:-6px;background:#1d1d1de6}
+.sheet>*{position:absolute}
+.text{left:11px;width:max-content;font-size:17px;line-height:22.4px;letter-spacing:.02px;white-space:pre-wrap;overflow-wrap:break-word}
+.text b{font-weight:600}
+.text u{display:inline-block;width:88px;height:1px}
+.photo{left:1px;top:1px;background-size:cover;background-position:50% 50%;border-radius:15px 15px 4px 4px}
+.stamp{right:11px;bottom:5px}
+.time img{display:block;opacity:.5;margin-top:.5px}
+.chip{right:7px;bottom:7px;height:18px;padding:2.5px 7px 0;border-radius:9px;background:#0000004d}.chip .time{color:#fff}.chip .time img{opacity:1}
+.share{position:absolute;bottom:1px;width:30px;height:30px;border-radius:50%;background:#2a2a2cc9;box-shadow:inset 0 0 0 .5px #ffffff14;color:#fff}
+.share svg{position:absolute;left:3px;top:3px}
+.fold{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.nav{width:40px;height:40px;transform-origin:50% 50%}
+.count{min-width:20px;height:20px;border-radius:10px;background:#3e88f7;font-size:13px;line-height:20px;text-align:center;font-variant-numeric:tabular-nums;pointer-events:none}
+.mini{position:absolute;inset:0;background:#2c2c2e;background-size:cover;background-position:50% 50%}
+.mute{width:165px;height:40px;font-size:17px;font-weight:500;letter-spacing:.02px}
+.title small{color:#ffffff80}
+.face{width:38px;height:38px;border-radius:50%;background-size:cover;pointer-events:none}
